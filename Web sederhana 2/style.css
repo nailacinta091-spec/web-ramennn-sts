@@ -1,0 +1,160 @@
+.main-color {
+    background-color: #B8DB80;
+}
+.pelayanan {
+    background-color: #9CAB84;
+}
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),url('japanese-restaurant-nusa-dua-bali.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+body {
+    background-color: #F7F6D3;
+}
+
+h4 { 
+    text-align: center;
+}
+.col-md-3 {
+    height: auto;
+    object-fit: cover;
+}
+.container {
+    text-align: center;
+}
+
+.pelayanan .icon-circle {
+    width: 90px;
+    height: 90px;
+    border: solid 2px;
+}
+
+.menu-favorit {
+    background-color: #89986D;
+}
+
+.menu-favorit-content {
+    transition: .3s;
+}
+
+.menu-favorit-content:hover {
+    transform: scale(1.1);
+}
+
+.menu-favorit {
+    background-color: #E8DFCA;
+}
+
+.menu-favorit-content {
+    transition: .3s;
+}
+
+.menu-favorit-content:hover {
+    transform: scale(1.1);
+}
+
+/* menu favorit */
+
+.best {
+    background-color: #F6EFD2;
+}
+
+.menu-favorit {
+    background-color: #F0F0F0;
+}
+
+.menu-favorit-content {
+    transition: .3s;
+}
+
+.menu-favorit-content:hover {
+    transform: scale(1.1);
+}
+
+
+/* testimony */
+.testimony {
+    background-color: #005F02;
+}
+
+.testimony-card {
+    background: rgba(170, 182, 212, 0.07) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 16px;
+    padding: 28px;
+    transition: .3s;
+    height: 100%;
+}
+
+.testimony-card:hover {
+    transform: translateY(-6px);
+    background: rgba(218, 219, 224, 0.13);
+    border-color: rgba(180, 210, 215, 0.3);
+}
+
+.testimony-card .quote-icon {
+    font-size: 2rem;
+    color: rgba(215, 223, 227, 0.3);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.testimony-card h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #c2a1a1;
+    margin-bottom: 4px;
+}
+
+.testimony-card .author {
+    font-size: 0.8rem;
+    color: rgba(170, 132, 132, 0.55);
+    margin-bottom: 12px;
+}
+
+.testimony-card p {
+    font-size: 0.88rem;
+    color: #89986D;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.testimony-card .stars {
+    color: #f5f242;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+/* subscribe */
+
+.subscribe-content {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* produk banner */
+
+
+
+footer {
+    background-color: #89986D;
+}
+
+.footer {
+    background-color: #89986D;
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: #fff;
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #d6c2d5;
+}
+.fw-bold {
+    color: black;
+}
